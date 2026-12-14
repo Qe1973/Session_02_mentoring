@@ -1,4 +1,3 @@
-```# Session_02_mentoring
 PS C:\Users\pc\Desktop\Session_02_mentoring> node cafe.js
 Corner Cafe is open
 Customer: qeti
@@ -17,4 +16,3 @@ Customer: qeti
 Order: 2 x latte
 Total:16 Gel
 Paid: true
-PS C:\Users\pc\Desktop\Session_02_mentoring```
